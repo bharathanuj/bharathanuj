@@ -1,32 +1,54 @@
-# Hi, I’m Bharath Anuj
+# ![Bharath Anuj](./assets/profile-banner.svg)
 
-I’m pursuing an MBA in Infrastructure Development and Management at SCMHRD, Pune. Before my MBA, I studied Computer Science at Amrita Vishwa Vidyapeetham and worked as a software engineer at Bosch. I’m interested in how software, data, and AI can help teams make better decisions on infrastructure projects.
+**MBA in Infrastructure Development and Management · SCMHRD, Pune**
 
-## What I’m building
+I previously worked at Soil Sens and Bosch Global Software Technologies.
 
-**[Project KARMA](https://github.com/bharathanuj/ProjectKarma)** started with a question: How do you make an investment decision today for an infrastructure project that will run for the next 20 years?
+[Project KARMA](#project-karma) || [MBA projects](#mba-projects) || [Undergraduate projects](#undergraduate-projects) || [Experience](#experience) 
 
-I’m building it with Saurav Parmar, a civil engineer. We’re starting with highway public-private partnerships. KARMA reviews a Model Concession Agreement against relevant policies, regulations, and statutory requirements, flags gaps and linked risks, and produces a feasibility score with a source-backed report. Our next step is to test it against records from a completed project and compare its findings with what happened during execution.
+## Project KARMA
+
+> How do you make an investment decision today for an infrastructure project that will run for the next 20 years?
+
+We’re the Project KARMA team. We started with highway public-private partnerships and a practical question: if land handover slips, what happens to the construction schedule, revenue, and ability to service debt?
+
+The prototype screens concession agreements across seven stages of the project lifecycle. It flags evidence gaps and links findings to the original pages so an analyst can check what the agreement says and what still needs verification.
+
+[Visit Project KARMA](https://project-karma-ebon.vercel.app/) · [![Project KARMA source repository](./assets/github.svg)](https://github.com/bharathanuj/ProjectKarma)
+
+## MBA projects
+
+| Project | What it does |
+| --- | --- |
+| **Nirva** | A green building materials platform concept that helps buyers discover sustainable alternatives and compare them on price and the evidence behind suppliers’ claims. |
+| **News monitoring and briefing bot** | Collects news from multiple sources, removes duplicate stories, groups them by sector, and sends an email briefing. |
+| **Multi-agent research workflow** | Uses Gemini in an analyst-and-critic loop. One agent drafts an analysis, another challenges its assumptions and flags gaps, and the draft is revised based on that feedback. |
+
+## Undergraduate projects
+
+| Project | What it does |
+| --- | --- |
+| [Diabetic Retinopathy Detection](https://github.com/bharathanuj/Diabetic_retinopathy) | Uses ResNet50V2 to classify retinal images in the Messidor-2 dataset by diabetic retinopathy severity. |
+| [COVID-19 Detection from CT Images](https://github.com/bharathanuj/Covid-19-Detection) | Extracts features from chest CT images using deep learning models, then uses a support vector machine to classify the scans. |
+| [Anaemia Detection Using Image Processing](https://github.com/bharathanuj/Anemia-Detection-using-image-processing) | Explores whether visual features extracted from eye and fingernail images can help identify signs of anaemia. |
+| [Speech-to-Face](https://github.com/bharathanuj/Voice-to-face) | Explores whether a generative adversarial network can use features from a speech recording to generate a plausible face representation. |
+| [Image Captioning in Tamil and Telugu](https://github.com/bharathanuj/Image-Captioning) | Uses a CNN to extract image features and an attention-based LSTM to generate captions, then compares results across Tamil and Telugu. |
 
 ## Experience
 
 | Role | Work |
 | --- | --- |
-| **Bosch Global Software Technologies** · Associate Software Engineer · Jul 2023–Mar 2025 | Automated data workflows, integrated ML models into production, and built analytics dashboards. |
-| **Bosch Global Software Technologies** · Project Trainee Intern · Jan–May 2023 | Built an entity-based Q&A bot using Node.js and Azure. |
-| **Soil Sens** · Machine Learning Intern · Jul–Sep 2022 | Developed a plant disease forecasting model using pomegranate leaf and weather data. |
+| **Associate Software Engineer · Bosch Global Software Technologies** · Jul 2023–Mar 2025 | Built a RAG support chatbot that reduced incoming requests by about 15 per week. Automated CI/CD workflows with GitHub Actions, saving about 15 hours per week, and built KPI dashboards in Power BI and Kibana. Received the **Best Employee Award, Q3 2024**. |
+| **Project Trainee Intern · Bosch Global Software Technologies** · Jan–May 2023 | Built an entity-based Q&A bot using Node.js and Azure. |
+| **Machine Learning Intern · Soil Sens** · Jul–Sep 2022 | Developed a plant disease forecasting model using pomegranate leaf and weather data. |
 
-My academic work includes deep learning, computer vision, and published AI research in healthcare and agriculture.
+## Education and campus life
 
-## Tools and skills
+- **SCMHRD, Pune** · MBA in Infrastructure Development and Management, 2026–28
+- **Amrita Vishwa Vidyapeetham** · B.Tech in Computer Science and Engineering
+- **Guest Lecture Team, SCMHRD** · Helped bring industry speakers to campus and coordinate guest lectures.
+- **SAMVAD 2026** · National finalist in article writing.
 
-- **Languages:** Python, JavaScript, TypeScript, Java, C/C++, SQL
-- **Application development:** React, Node.js, Spring Boot
-- **AI and data:** TensorFlow, PyTorch, scikit-learn, OpenCV, retrieval-augmented generation (RAG), Power BI
-- **Deployment and infrastructure:** Docker, GitHub Actions, AWS, Azure, Elasticsearch
+Outside work, I play keyboard and guitar, sing in a choir, and enjoy staying active. I’m interested in product management and technology consulting, especially where software meets infrastructure and operations.
 
-## Connect
-
-I’m open to collaborating on AI tools and applied analytics, especially for infrastructure and investment decisions.
-
-[LinkedIn](https://www.linkedin.com/in/bharath-anuj-090876175/) · [Email](mailto:bharath.anuj@gmail.com)
+[![LinkedIn profile](./assets/linkedin.svg)](https://www.linkedin.com/in/bharath-anuj-090876175/)     [![GitHub profile](./assets/github.svg)](https://github.com/bharathanuj)
