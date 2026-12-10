@@ -4,7 +4,7 @@
 
 I previously worked at Soil Sens and Bosch Global Software Technologies.
 
-[Project KARMA](#project-karma) · [MBA projects](#mba-projects) · [Undergraduate projects](#undergraduate-projects) · [Experience](#experience) · [![LinkedIn profile](./assets/linkedin.svg)](https://www.linkedin.com/in/bharath-anuj-090876175/)
+[Project KARMA](#project-karma) · [MBA projects](#mba-projects) · [Undergraduate projects](#undergraduate-projects) · [Experience](#experience) · 
 
 ## Project KARMA
 
