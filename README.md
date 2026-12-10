@@ -4,7 +4,7 @@
 
 I previously worked at Soil Sens and Bosch Global Software Technologies.
 
-[Project KARMA](#project-karma) · [MBA projects](#mba-projects) · [Undergraduate projects](#undergraduate-projects) · [Experience](#experience) · 
+[Project KARMA](#project-karma) || [MBA projects](#mba-projects) || [Undergraduate projects](#undergraduate-projects) || [Experience](#experience) 
 
 ## Project KARMA
 
@@ -51,4 +51,4 @@ The prototype screens concession agreements across seven stages of the project l
 
 Outside work, I play keyboard and guitar, sing in a choir, and enjoy staying active. I’m interested in product management and technology consulting, especially where software meets infrastructure and operations.
 
-[![LinkedIn profile](./assets/linkedin.svg)](https://www.linkedin.com/in/bharath-anuj-090876175/) · [![GitHub profile](./assets/github.svg)](https://github.com/bharathanuj)
+[![LinkedIn profile](./assets/linkedin.svg)](https://www.linkedin.com/in/bharath-anuj-090876175/)     [![GitHub profile](./assets/github.svg)](https://github.com/bharathanuj)
