@@ -1,79 +1,32 @@
-### 👋 Hello there!
+# Hi, I’m Bharath Anuj
 
-## I'm Bharath Anuj — Engineer. Explorer. Problem Solver.
+I’m pursuing an MBA in Infrastructure Development and Management at SCMHRD, Pune. Before my MBA, I studied Computer Science at Amrita Vishwa Vidyapeetham and worked as a software engineer at Bosch. I’m interested in how software, data, and AI can help teams make better decisions on infrastructure projects.
 
-- 🏢 Currently based in Bengaluru, India
-- 🎓 B.Tech in Computer Science from Amrita Vishwa Vidyapeetham
-- 💡 Passionate about **AI, Data Science, Deep Learning, and Automation**
-- 🚀 Always ready to jump into new challenges and learn something extraordinary
-- 🤝 Open to collaborations, cool projects, and opportunities worldwide
+## What I’m building
 
----
+**[Project KARMA](https://github.com/bharathanuj/ProjectKarma)** started with a question: How do you make an investment decision today for an infrastructure project that will run for the next 20 years?
 
-🌟 **About Me**
+I’m building it with Saurav Parmar, a civil engineer. We’re starting with highway public-private partnerships. KARMA reviews a Model Concession Agreement against relevant policies, regulations, and statutory requirements, flags gaps and linked risks, and produces a feasibility score with a source-backed report. Our next step is to test it against records from a completed project and compare its findings with what happened during execution.
 
-Ever since I wrote my first "Hello, World!", I've been fascinated by how code can change the world. I'm a curious soul at heart — whether it's developing scalable AI pipelines, optimizing code for real-world deployment, or just hacking together a side project for fun, I love to get my hands dirty with tech!
+## Experience
 
----
+| Role | Work |
+| --- | --- |
+| **Bosch Global Software Technologies** · Associate Software Engineer · Jul 2023–Mar 2025 | Automated data workflows, integrated ML models into production, and built analytics dashboards. |
+| **Bosch Global Software Technologies** · Project Trainee Intern · Jan–May 2023 | Built an entity-based Q&A bot using Node.js and Azure. |
+| **Soil Sens** · Machine Learning Intern · Jul–Sep 2022 | Developed a plant disease forecasting model using pomegranate leaf and weather data. |
 
-💼 **Professional Journey**
+My academic work includes deep learning, computer vision, and published AI research in healthcare and agriculture.
 
-**Bosch Global Software Technologies**  
-*Associate Software Engineer*  
-_Jul 2023 – Mar 2025_  
-- Automated data workflows, integrated ML models into production (Python, Node.js, Spring Boot)
-- Built dashboards and analytics solutions (Power BI, SQL, GitHub Actions)
-- Collaborated with awesome teams to deliver robust and scalable solutions
+## Tools and skills
 
-**Bosch Global Software Technologies**  
-*Project Trainee Intern*  
-_Jan 2023 – May 2023_  
-- Built an entity-based Q&A bot (Node.js, JavaScript, Azure, GitHub Actions)
-- Got my first taste of deploying AI solutions in the cloud
+- **Languages:** Python, JavaScript, TypeScript, Java, C/C++, SQL
+- **Application development:** React, Node.js, Spring Boot
+- **AI and data:** TensorFlow, PyTorch, scikit-learn, OpenCV, retrieval-augmented generation (RAG), Power BI
+- **Deployment and infrastructure:** Docker, GitHub Actions, AWS, Azure, Elasticsearch
 
-**Soil Sens**  
-*Machine Learning Intern*  
-_Jul 2022 – Sep 2022_  
-- Designed a plant disease forecasting model using pomegranate leaf and weather data
-- Applied ML to make a difference in agri-tech
+## Connect
 
----
+I’m open to collaborating on AI tools and applied analytics, especially for infrastructure and investment decisions.
 
-🧠 **Academic & Research**
-
-- Major project in **Deep Learning** — from building models to presenting real-world solutions  
-- Hands-on with **Computer Vision, Data Analytics, and LLM-based AI bots**
-- Research publications in AI for Healthcare and Agriculture
-
----
-
-🚀 **Skills Snapshot**
-
-- **Languages:** Python, JavaScript, Java, C/C++, SQL, TypeScript
-- **Frameworks/Libraries:** TensorFlow, PyTorch, Scikit-learn, OpenCV, React, Node.js, Spring Boot
-- **Cloud & Tools:** AWS, Azure, Power BI, Docker, GitHub Actions, Elasticsearch
-- **Special Powers:** Data pipelines, Model deployment, RAG, LLM APIs, Automation
-
----
-
-🎯 **What I Bring to the Table**
-
-- A knack for breaking complex problems into actionable solutions  
-- A team player who lifts others and loves a good brainstorm  
-- Never afraid to learn, unlearn, and relearn  
-- Communication skills that make even the toughest concepts sound simple  
-- A genuine love for building things that matter
-
-
-
-📬 **Let's Connect!**
-
-<a href="mailto:bharath.anuj@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
-[<img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>][linkedin]
-
-[linkedin]: https://www.linkedin.com/in/bharath-anuj-090876175/
-
----
-
-✨ _Always eager to connect, collaborate, and create something impactful. Let’s turn ideas into reality!_
-
+[LinkedIn](https://www.linkedin.com/in/bharath-anuj-090876175/) · [Email](mailto:bharath.anuj@gmail.com)
