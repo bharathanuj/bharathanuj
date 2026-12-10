@@ -4,7 +4,7 @@
 
 I previously worked at Soil Sens and Bosch Global Software Technologies.
 
-[Project KARMA](#project-karma) · [MBA projects](#mba-projects) · [Undergraduate projects](#undergraduate-projects) · [Experience](#experience) · [LinkedIn](https://www.linkedin.com/in/bharath-anuj-090876175/)
+[Project KARMA](#project-karma) · [MBA projects](#mba-projects) · [Undergraduate projects](#undergraduate-projects) · [Experience](#experience) · [💼 LinkedIn](https://www.linkedin.com/in/bharath-anuj-090876175/)
 
 ## Project KARMA
 
@@ -14,7 +14,7 @@ We’re the Project KARMA team. We started with highway public-private partnersh
 
 The prototype screens concession agreements across seven stages of the project lifecycle. It flags evidence gaps and links findings to the original pages so an analyst can check what the agreement says and what still needs verification.
 
-[Explore Project KARMA](https://github.com/bharathanuj/ProjectKarma)
+[Visit Project KARMA](https://project-karma-ebon.vercel.app/) · [🐙 GitHub repository](https://github.com/bharathanuj/ProjectKarma)
 
 ## MBA projects
 
@@ -51,4 +51,4 @@ The prototype screens concession agreements across seven stages of the project l
 
 Outside work, I play keyboard and guitar, sing in a choir, and enjoy staying active. I’m interested in product management and technology consulting, especially where software meets infrastructure and operations.
 
-[LinkedIn](https://www.linkedin.com/in/bharath-anuj-090876175/) · [GitHub](https://github.com/bharathanuj)
+[💼 LinkedIn](https://www.linkedin.com/in/bharath-anuj-090876175/) · [🐙 GitHub](https://github.com/bharathanuj)
