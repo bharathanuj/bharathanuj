@@ -4,10 +4,10 @@
 <rect x="0" y="0" width="640" height="162" rx="10" fill="#101b2f" stroke="none"/>
 <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#34465c"/></pattern></defs>
 <style>@media (prefers-reduced-motion: no-preference) { .route { stroke-dasharray:1; animation:draw 1.6s ease-out both; } @keyframes draw { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } } }</style>
-<rect x="496" y="16" width="124" height="110" fill="url(#grid)" opacity=".5"/>
-<path class="route" pathLength="1" d="M505 106 Q550 101 606 75" fill="none" stroke="#bd697b" stroke-width="3"/>
-<circle cx="505" cy="106" r="4" fill="#f3d0d8"/><circle cx="606" cy="75" r="4" fill="#f3d0d8"/>
-<rect x="389" y="23" width="228" height="35" rx="10" fill="#38263a" stroke="#bd697b"/><text x="402" y="48" fill="#f3d0d8" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Open to internships</text>
+<rect x="514" y="16" width="106" height="110" fill="url(#grid)" opacity=".5"/>
+<path class="route" pathLength="1" d="M437 103 C505 105 530 81 566 85 S590 83 609 68" fill="none" stroke="#bd697b" stroke-width="3"/>
+<circle cx="437" cy="103" r="4" fill="#f3d0d8"/><circle cx="609" cy="68" r="7" fill="#f3d0d8"/>
+<rect x="365" y="23" width="252" height="35" rx="10" fill="#38263a" stroke="#bd697b"/><text x="391" y="48" fill="#f3d0d8" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Open to internships</text>
 <text x="24" y="72" fill="#f7f2e8" font-size="46" font-family="Georgia, 'Times New Roman', serif">Bharath Anuj</text><path d="M26 85H86" stroke="#bd697b" stroke-width="3"/>
-<text x="24" y="115" fill="#c3cddd" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Engineer to MBA · Infrastructure,</text><text x="24" y="144" fill="#c3cddd" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">product and technology consulting</text>
+<text x="24" y="115" fill="#c3cddd" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Engineer to MBA</text><text x="24" y="144" fill="#c3cddd" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">Infrastructure, product and technology consulting</text>
 </svg>
