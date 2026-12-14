@@ -1,6 +1,4 @@
-# Bharath Anuj
-
-![Bharath Anuj. Engineer to MBA. Infrastructure, product and technology consulting. Open to internships.](./assets/profile-banner.svg)
+# ![Bharath Anuj. Engineer to MBA. Infrastructure, product and technology consulting. Open to internships.](./assets/profile-banner.svg)
 
 **MBA in Infrastructure Development and Management · SCMHRD, Pune**
 
@@ -12,9 +10,10 @@ I’m a software engineer studying infrastructure management. At Bosch, I built 
 <a href="https://www.linkedin.com/in/bharath-anuj-090876175/"><img src="./assets/linkedin.svg" width="36" alt="LinkedIn profile"></a>
 <a href="https://github.com/bharathanuj"><img src="./assets/github.svg" width="36" alt="GitHub profile"></a>
 <a href="mailto:Bharath.anuj@gmail.com"><img src="./assets/email.svg" width="36" alt="Email Bharath at Gmail"></a>
-<a href="mailto:bharathanuj_mbaidm2026@scmhrd.edu"><img src="./assets/email.svg" width="36" alt="Email Bharath at SCMHRD"></a>
 <a href="https://docs.google.com/document/d/1LIBGOMfCntS0_DukM99e_-r8-zaZAO4t/edit?usp=sharing"><img src="./assets/resume.svg" width="36" alt="Open Bharath’s résumé"></a>
 </p>
+
+<p align="center"><a href="mailto:bharathanuj_mbaidm2026@scmhrd.edu">Campus email</a></p>
 
 <p align="center">
 <a href="#project-karma">Project KARMA</a> · <a href="#experience">Experience</a> · <a href="#mba-projects">MBA projects</a> · <a href="#career-journey">Career journey</a> · <a href="#undergraduate-projects">Undergraduate projects</a> · <a href="#education-and-campus-life">Education and campus life</a>
@@ -22,7 +21,7 @@ I’m a software engineer studying infrastructure management. At Bosch, I built 
 
 ## Project KARMA
 
-> How do you make an investment decision today for an infrastructure project that will run for the next 20 years?
+[![Project KARMA: How do you make an investment decision today for an infrastructure project that will run for the next 20 years?](./assets/karma-card.svg)](https://project-karma-ebon.vercel.app/)
 
 We’re the Project KARMA team. We started with highway public-private partnerships and a practical question: if land handover slips, what happens to the construction schedule, revenue, and ability to service debt?
 
@@ -30,15 +29,12 @@ The prototype screens concession agreements across seven stages of the project l
 
 [Visit Project KARMA](https://project-karma-ebon.vercel.app/) · [Source repository](https://github.com/bharathanuj/ProjectKarma)
 
-![Project KARMA prototype: screens seven lifecycle stages and links evidence to source pages. The founding question looks at a 20-year investment horizon.](./assets/karma-card.svg)
-
 ## Experience
 
 My work spans support tools, delivery automation, analytics, and applied machine learning.
 
-![Bosch Associate Software Engineer, Jul 2023–Mar 2025: RAG chatbot reduced incoming requests by about 15 per week and GitHub Actions CI/CD saved about 15 hours per week. Best Employee Award, Q3 2024. Bosch Project Trainee Intern, Jan–May 2023: entity-based Q&A bot using Node.js and Azure. Soil Sens Machine Learning Intern, Jul–Sep 2022: plant disease forecasting using pomegranate leaf and weather data.](./assets/experience-timeline.svg)
+![Bosch Associate Software Engineer, Jul 2023–Mar 2025: RAG chatbot reduced incoming requests by about 15 per week and GitHub Actions CI/CD saved about 15 hours per week. KPI dashboards in Power BI and Kibana. Best Employee Award, Q3 2024. Bosch Project Trainee Intern, Jan–May 2023: entity-based Q&A bot using Node.js and Azure. Soil Sens Machine Learning Intern, Jul–Sep 2022: plant disease forecasting using pomegranate leaf and weather data.](./assets/experience-timeline.svg)
 
-At Bosch, I also built KPI dashboards in Power BI and Kibana.
 
 ## MBA projects
 
@@ -46,11 +42,7 @@ These projects explore building materials, news monitoring, and AI-assisted rese
 
 ![Nirva. Compare sustainable building materials on price and evidence behind supplier claims.](./assets/nirva-card.svg)
 
-**News monitoring and briefing bot**
-
 ![News monitoring and briefing bot. Collect news, remove duplicates and group stories by sector for an email briefing.](./assets/news-bot-card.svg)
-
-**Multi-agent research workflow**
 
 ![Multi-agent research workflow. Use Gemini to draft an analysis, challenge its assumptions and revise it after feedback.](./assets/multi-agent-card.svg)
 
