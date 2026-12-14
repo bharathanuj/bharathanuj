@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="203" viewBox="0 0 640 203" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="219" viewBox="0 0 640 219" role="img" aria-labelledby="title desc">
 <title id="title">Project KARMA</title>
 <desc id="desc">How do you make an investment decision today for an infrastructure project that will run for the next 20 years? Seven lifecycle stages. Evidence linked to source pages. 20-year horizon.</desc>
-<rect x="0" y="0" width="640" height="203" rx="10" fill="#101b2f" stroke="none"/>
+<rect x="0" y="0" width="640" height="219" rx="10" fill="#101b2f" stroke="none"/>
 <text x="24" y="40" fill="#f7f2e8" font-size="33" font-family="Georgia, 'Times New Roman', serif">Project KARMA</text>
-<text x="24" y="77" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">How do you make an investment decision today</text>
-<text x="24" y="106" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">for an infrastructure project that will run for</text>
-<text x="24" y="135" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">the next 20 years?</text>
-<rect x="24" y="155" width="139" height="34" rx="10" fill="#38263a" stroke="#bd697b"/><text x="32" y="180" fill="#f3d0d8" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Seven stages</text>
-<rect x="175" y="155" width="254" height="34" rx="10" fill="#38263a" stroke="#bd697b"/><text x="183" y="180" fill="#f3d0d8" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Source-linked evidence</text>
-<rect x="441" y="155" width="179" height="34" rx="10" fill="#38263a" stroke="#bd697b"/><text x="449" y="180" fill="#f3d0d8" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">20-year horizon</text>
+<text x="24" y="77" fill="#e0e7ef" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">How do you make an investment decision today</text>
+<text x="24" y="106" fill="#e0e7ef" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">for an infrastructure project that will run for</text>
+<text x="24" y="135" fill="#e0e7ef" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">the next 20 years?</text>
+<rect x="24" y="161" width="162" height="40" rx="10" fill="#38263a" stroke="#bd697b"/><text x="38" y="188" fill="#f3d0d8" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">Seven stages</text>
+<rect x="201" y="161" width="192" height="40" rx="10" fill="#38263a" stroke="#bd697b"/><text x="215" y="188" fill="#f3d0d8" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">Evidence linked</text>
+<rect x="408" y="161" width="207" height="40" rx="10" fill="#38263a" stroke="#bd697b"/><text x="422" y="188" fill="#f3d0d8" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">20-year horizon</text>
 </svg>
