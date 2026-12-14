@@ -50,7 +50,7 @@ These projects explore building materials, news monitoring, and AI-assisted rese
 
 My path runs from computer science at Amrita through Soil Sens and Bosch to an infrastructure MBA at SCMHRD.
 
-![Career journey: Amrita B.Tech in Computer Science and Engineering, Soil Sens machine learning internship, Bosch project trainee internship and associate software engineering role, then SCMHRD’s infrastructure MBA, 2026–28.](./assets/career-journey.svg)
+![Career journey: Amrita B.Tech in Computer Science and Engineering, Soil Sens machine learning internship, Bosch project trainee internship and associate software engineering role, then SCMHRD’s infrastructure MBA, 2026–28.](./assets/career-timeline.svg)
 
 ## Undergraduate projects
 
