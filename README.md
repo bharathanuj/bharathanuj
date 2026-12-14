@@ -1,30 +1,63 @@
-# ![Bharath Anuj](./assets/profile-banner.svg)
+# ![Bharath Anuj. Engineer to MBA. Infrastructure, product and technology consulting. Open to internships.](./assets/profile-banner.svg)
 
 **MBA in Infrastructure Development and Management · SCMHRD, Pune**
 
-I previously worked at Soil Sens and Bosch Global Software Technologies.
+Looking for product management and technology consulting internships.
 
-[Project KARMA](#project-karma) || [MBA projects](#mba-projects) || [Undergraduate projects](#undergraduate-projects) || [Experience](#experience) 
+I’m a software engineer studying infrastructure management. At Bosch, I built a RAG support chatbot and automated CI/CD, and I’m interested in how software can improve long-term investment decisions.
+
+<p align="center">
+<a href="https://www.linkedin.com/in/bharath-anuj-090876175/"><img src="./assets/linkedin.svg" width="36" alt="LinkedIn profile"></a>
+<a href="https://github.com/bharathanuj"><img src="./assets/github.svg" width="36" alt="GitHub profile"></a>
+<a href="mailto:Bharath.anuj@gmail.com"><img src="./assets/email.svg" width="36" alt="Email Bharath at Gmail"></a>
+<a href="https://docs.google.com/document/d/1LIBGOMfCntS0_DukM99e_-r8-zaZAO4t/edit?usp=sharing"><img src="./assets/resume.svg" width="36" alt="Open Bharath’s résumé"></a>
+</p>
+
+<p align="center"><a href="mailto:bharathanuj_mbaidm2026@scmhrd.edu">Campus email</a></p>
+
+<p align="center">
+<a href="#project-karma">Project KARMA</a> · <a href="#experience">Experience</a> · <a href="#mba-projects">MBA projects</a> · <a href="#career-journey">Career journey</a> · <a href="#undergraduate-projects">Undergraduate projects</a> · <a href="#education-and-campus-life">Education and campus life</a>
+</p>
 
 ## Project KARMA
 
-> How do you make an investment decision today for an infrastructure project that will run for the next 20 years?
+[![Project KARMA: How do you make an investment decision today for an infrastructure project that will run for the next 20 years?](./assets/karma-card.svg)](https://project-karma-ebon.vercel.app/)
 
 We’re the Project KARMA team. We started with highway public-private partnerships and a practical question: if land handover slips, what happens to the construction schedule, revenue, and ability to service debt?
 
 The prototype screens concession agreements across seven stages of the project lifecycle. It flags evidence gaps and links findings to the original pages so an analyst can check what the agreement says and what still needs verification.
 
-[Visit Project KARMA](https://project-karma-ebon.vercel.app/) · [![Project KARMA source repository](./assets/github.svg)](https://github.com/bharathanuj/ProjectKarma)
+[Visit Project KARMA](https://project-karma-ebon.vercel.app/) · [Source repository](https://github.com/bharathanuj/ProjectKarma)
+
+## Experience
+
+My work spans support tools, delivery automation, analytics, and applied machine learning.
+
+![Bosch Associate Software Engineer, Jul 2023–Mar 2025: RAG chatbot reduced incoming requests by about 15 per week and GitHub Actions CI/CD saved about 15 hours per week. KPI dashboards in Power BI and Kibana. Best Employee Award, Q3 2024. Bosch Project Trainee Intern, Jan–May 2023: entity-based Q&A bot using Node.js and Azure. Soil Sens Machine Learning Intern, Jul–Sep 2022: plant disease forecasting using pomegranate leaf and weather data.](./assets/experience-timeline.svg)
+
 
 ## MBA projects
 
-| Project | What it does |
-| --- | --- |
-| **Nirva** | A green building materials platform concept that helps buyers discover sustainable alternatives and compare them on price and the evidence behind suppliers’ claims. |
-| **News monitoring and briefing bot** | Collects news from multiple sources, removes duplicate stories, groups them by sector, and sends an email briefing. |
-| **Multi-agent research workflow** | Uses Gemini in an analyst-and-critic loop. One agent drafts an analysis, another challenges its assumptions and flags gaps, and the draft is revised based on that feedback. |
+These projects explore building materials, news monitoring, and AI-assisted research.
+
+![Nirva. Compare sustainable building materials on price and evidence behind supplier claims.](./assets/nirva-card.svg)
+
+![News monitoring and briefing bot. Collect news, remove duplicates and group stories by sector for an email briefing.](./assets/news-bot-card.svg)
+
+![Multi-agent research workflow. Use Gemini to draft an analysis, challenge its assumptions and revise it after feedback.](./assets/multi-agent-card.svg)
+
+## Career journey
+
+My path runs from computer science at Amrita through Soil Sens and Bosch to an infrastructure MBA at SCMHRD.
+
+![Career journey: Amrita B.Tech in Computer Science and Engineering, Soil Sens machine learning internship, Bosch project trainee internship and associate software engineering role, then SCMHRD’s infrastructure MBA, 2026–28.](./assets/career-timeline.svg)
 
 ## Undergraduate projects
+
+Five projects from my computer science degree.
+
+<details>
+<summary>Undergraduate machine learning projects (5)</summary>
 
 | Project | What it does |
 | --- | --- |
@@ -34,13 +67,7 @@ The prototype screens concession agreements across seven stages of the project l
 | [Speech-to-Face](https://github.com/bharathanuj/Voice-to-face) | Explores whether a generative adversarial network can use features from a speech recording to generate a plausible face representation. |
 | [Image Captioning in Tamil and Telugu](https://github.com/bharathanuj/Image-Captioning) | Uses a CNN to extract image features and an attention-based LSTM to generate captions, then compares results across Tamil and Telugu. |
 
-## Experience
-
-| Role | Work |
-| --- | --- |
-| **Associate Software Engineer · Bosch Global Software Technologies** · Jul 2023–Mar 2025 | Built a RAG support chatbot that reduced incoming requests by about 15 per week. Automated CI/CD workflows with GitHub Actions, saving about 15 hours per week, and built KPI dashboards in Power BI and Kibana. Received the **Best Employee Award, Q3 2024**. |
-| **Project Trainee Intern · Bosch Global Software Technologies** · Jan–May 2023 | Built an entity-based Q&A bot using Node.js and Azure. |
-| **Machine Learning Intern · Soil Sens** · Jul–Sep 2022 | Developed a plant disease forecasting model using pomegranate leaf and weather data. |
+</details>
 
 ## Education and campus life
 
@@ -50,5 +77,3 @@ The prototype screens concession agreements across seven stages of the project l
 - **SAMVAD 2026** · National finalist in article writing.
 
 Outside work, I play keyboard and guitar, sing in a choir, and enjoy staying active. I’m interested in product management and technology consulting, especially where software meets infrastructure and operations.
-
-[![LinkedIn profile](./assets/linkedin.svg)](https://www.linkedin.com/in/bharath-anuj-090876175/)     [![GitHub profile](./assets/github.svg)](https://github.com/bharathanuj)

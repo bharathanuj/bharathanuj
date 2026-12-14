@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="title desc">
+<title id="title">Résumé</title>
+<desc id="desc">Document icon.</desc>
+<rect x="0" y="0" width="36" height="36" rx="10" fill="#101b2f" stroke="none"/>
+<path d="M11 7h9l5 5v17H11z" fill="none" stroke="#f7f2e8" stroke-width="1.7"/><path d="M20 7v6h5M15 18h7m-7 5h7" fill="none" stroke="#bd697b" stroke-width="1.7"/>
+<path d="M10 32H26" stroke="#bd697b" stroke-width="1.5"/>
+</svg>

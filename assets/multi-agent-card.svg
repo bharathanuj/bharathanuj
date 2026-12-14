@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="113" viewBox="0 0 640 113" role="img" aria-labelledby="title desc">
+<title id="title">Multi-agent research workflow</title>
+<desc id="desc">Use Gemini to draft an analysis, challenge its assumptions and revise it after feedback.</desc>
+<rect x="0" y="0" width="640" height="113" rx="10" fill="#101b2f" stroke="none"/>
+<rect x="13" y="10" width="614" height="93" rx="10" fill="#192942" stroke="#34465c"/><path d="M29 27V85" stroke="#bd697b" stroke-width="3"/><text x="44" y="39" fill="#f7f2e8" font-size="28" font-family="Georgia, 'Times New Roman', serif">Multi-agent research workflow</text><text x="44" y="67" fill="#e0e7ef" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">Use Gemini to draft an analysis, challenge</text><text x="44" y="91" fill="#e0e7ef" font-size="21" font-family="system-ui, 'Segoe UI', sans-serif">its assumptions and revise it after feedback.</text>
+<rect x="473" y="25" width="137" height="29" rx="8" fill="#38263a" stroke="#bd697b"/><text x="541.5" y="45" text-anchor="middle" fill="#f3d0d8" font-size="18" font-family="system-ui, sans-serif">AI workflow</text>
+</svg>
