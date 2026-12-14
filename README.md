@@ -4,7 +4,7 @@
 
 I previously worked at Soil Sens and Bosch Global Software Technologies.
 
-[Project KARMA](#project-karma) || [MBA projects](#mba-projects) || [Undergraduate projects](#undergraduate-projects) || [Experience](#experience) 
+[Project KARMA](#project-karma) || [Career journey](#career-journey) · [MBA projects](#mba-projects) || [Undergraduate projects](#undergraduate-projects) || [Experience](#experience) 
 
 ## Project KARMA
 
@@ -15,6 +15,10 @@ We’re the Project KARMA team. We started with highway public-private partnersh
 The prototype screens concession agreements across seven stages of the project lifecycle. It flags evidence gaps and links findings to the original pages so an analyst can check what the agreement says and what still needs verification.
 
 [Visit Project KARMA](https://project-karma-ebon.vercel.app/) · [![Project KARMA source repository](./assets/github.svg)](https://github.com/bharathanuj/ProjectKarma)
+
+## Career journey
+
+![Career journey: Amrita Computer Science, Soil Sens machine learning internship, Bosch internship and software engineering role, then SCMHRD infrastructure MBA with a branch to Project KARMA.](./assets/career-journey.svg)
 
 ## MBA projects
 
