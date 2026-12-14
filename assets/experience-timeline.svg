@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="407" viewBox="0 0 640 407" role="img" aria-labelledby="title desc">
+<title id="title">Experience</title>
+<desc id="desc">Bosch Global Software Technologies. Associate Software Engineer. Jul 2023–Mar 2025. RAG chatbot: about 15 fewer requests per week.. CI/CD automation: about 15 hours saved per week.. Best Employee Award, Q3 2024. Bosch Global Software Technologies. Project Trainee Intern. Jan–May 2023. Entity-based Q&amp;A bot using Node.js and Azure.. Soil Sens. Machine Learning Intern. Jul–Sep 2022. Plant disease forecasting from leaf and weather data.</desc>
+<rect x="0" y="0" width="640" height="407" rx="10" fill="#101b2f" stroke="none"/>
+<rect x="15" y="14" width="610" height="150" rx="10" fill="#192942" stroke="#34465c"/>
+<text x="30" y="41" fill="#f7f2e8" font-size="25" font-family="Georgia, 'Times New Roman', serif">Bosch Global Software Technologies</text><text x="30" y="68" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Associate Software Engineer</text><text x="399" y="68" fill="#c3cddd" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Jul 2023–Mar 2025</text>
+<text x="30" y="95" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">RAG chatbot: about 15 fewer requests per week.</text>
+<text x="30" y="120" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">CI/CD automation: about 15 hours saved per week.</text><rect x="26" y="128" width="350" height="30" rx="10" fill="#38263a" stroke="#bd697b"/><text x="35" y="151" fill="#f3d0d8" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Best Employee Award, Q3 2024</text>
+<rect x="15" y="177" width="610" height="98" rx="10" fill="#192942" stroke="#34465c"/>
+<text x="30" y="204" fill="#f7f2e8" font-size="25" font-family="Georgia, 'Times New Roman', serif">Bosch Global Software Technologies</text><text x="30" y="231" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Project Trainee Intern</text><text x="422" y="231" fill="#c3cddd" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Jan–May 2023</text>
+<text x="30" y="258" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Entity-based Q&amp;A bot using Node.js and Azure.</text>
+<rect x="15" y="288" width="610" height="98" rx="10" fill="#192942" stroke="#34465c"/>
+<text x="30" y="315" fill="#f7f2e8" font-size="25" font-family="Georgia, 'Times New Roman', serif">Soil Sens</text><text x="30" y="342" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Machine Learning Intern</text><text x="422" y="342" fill="#c3cddd" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Jul–Sep 2022</text>
+<text x="30" y="369" fill="#e0e7ef" font-size="23" font-family="system-ui, 'Segoe UI', sans-serif">Plant disease forecasting from leaf and weather data.</text>
+</svg>
