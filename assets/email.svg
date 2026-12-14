@@ -3,4 +3,5 @@
 <desc id="desc">Envelope icon.</desc>
 <rect x="0" y="0" width="36" height="36" rx="10" fill="#101b2f" stroke="none"/>
 <rect x="7" y="10" width="22" height="16" rx="3" fill="none" stroke="#f7f2e8" stroke-width="1.7"/><path d="m8 12 10 8 10-8" fill="none" stroke="#bd697b" stroke-width="1.7"/>
+<path d="M10 32H26" stroke="#bd697b" stroke-width="1.5"/>
 </svg>
